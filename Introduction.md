@@ -1,0 +1,1 @@
+So I am not sure where to begin but want to lay out some basics of what is important in an Electronic Medical Record (EMR) or also called Electronic Health Record (EHR) system.
