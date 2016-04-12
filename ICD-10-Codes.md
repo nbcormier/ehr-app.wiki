@@ -1,0 +1,3 @@
+These are the diagnosis codes and should be auto populated based on things selected throughout the exam.  
+If the patient has cataracts and the doctor selects that during the exam the program should remember that and populate a ICD-10 code suggesting cataracts (the doctor then could select this)  
+If the autorefractor is entered into the system this should also create a suggested code; myopia, hyperopia, etc
