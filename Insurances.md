@@ -1,0 +1,1 @@
+We take a lot of different insurances and each insurance has different copays for each exam.
